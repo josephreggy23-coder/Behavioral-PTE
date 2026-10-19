@@ -241,7 +241,7 @@ expression, and confirm the endpoint electrophysiologically.
 The tested environment uses Python 3.14.4. Exact tested package versions are listed in
 `requirements-tested.txt`.
 
-```text
+```bash
 python -m venv .venv
 ```
 
@@ -265,7 +265,7 @@ source .venv/bin/activate
 
 Then run:
 
-```text
+```bash
 pip install -r requirements-tested.txt
 python run_all.py
 pytest
