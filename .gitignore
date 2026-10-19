@@ -22,3 +22,5 @@ dist/
 .vscode/
 Thumbs.db
 .mypy_cache/
+coverage.xml
+.env
