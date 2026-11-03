@@ -306,6 +306,9 @@ results/all_statistics.csv        machine-readable statistics ledger
 src/                              analysis, modeling, plotting, and report generation
 tests/                            data-contract and pipeline tests
 run_all.py                        end-to-end analysis runner
+pyproject.toml                    project metadata and pytest configuration
+requirements.txt                  compatible minimum dependency versions
+requirements-tested.txt           exact package versions used for the checked results
 RESULTS.md                        generated detailed results report
 AI_ANALYSIS_SUMMARY.md            labeled AI-generated analysis summary; not a submission abstract
 ```
