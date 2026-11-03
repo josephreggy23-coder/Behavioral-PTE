@@ -274,9 +274,9 @@ pytest
 Useful options:
 
 ```bash
-python run_all.py --permutations 200
-python run_all.py --skip-permutation
-python run_all.py --seed 123
+python run_all.py --permutations 200   # fewer permutation-test iterations (default 1000)
+python run_all.py --skip-permutation    # skip the permutation test entirely
+python run_all.py --seed 123            # use a non-default random seed (default 20260809)
 ```
 
 The canonical workbook is
