@@ -26,6 +26,7 @@ SHEETS = [
 
 @lru_cache(maxsize=1)
 def _book() -> dict[str, pd.DataFrame]:
+    """Load and cache every required sheet, validating that none are missing."""
     if not config.DATA_XLSX.exists():
         raise FileNotFoundError(
             f"Dataset not found at {config.DATA_XLSX}. "
@@ -50,34 +51,42 @@ def _book() -> dict[str, pd.DataFrame]:
 
 
 def sheet(name: str) -> pd.DataFrame:
+    """Return a defensive copy of the named workbook sheet."""
     return _book()[name].copy()
 
 
 def habituation_trials() -> pd.DataFrame:
+    """Return the per-trial dark-flash habituation responses."""
     return sheet("habituation_trials")
 
 
 def fish_features() -> pd.DataFrame:
+    """Return the per-fish feature table."""
     return sheet("fish_features")
 
 
 def outcomes() -> pd.DataFrame:
+    """Return the 6 dpf outcome table."""
     return sheet("outcomes_6dpf")
 
 
 def cfos_cohort_features() -> pd.DataFrame:
+    """Return the feature table for the c-fos cohort."""
     return sheet("cfos_cohort_features")
 
 
 def cfos_pools() -> pd.DataFrame:
+    """Return the pooled c-fos qPCR measurements."""
     return sheet("cfos_pools")
 
 
 def ptz_challenge() -> pd.DataFrame:
+    """Return the PTZ challenge table."""
     return sheet("ptz_challenge")
 
 
 def session_log() -> pd.DataFrame:
+    """Return the recording session log."""
     return sheet("session_log")
 
 
