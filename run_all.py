@@ -31,6 +31,7 @@ from src import (
 
 
 def set_seeds(seed: int) -> None:
+    """Seed Python's and NumPy's global RNGs and report the seed used."""
     random.seed(seed)
     np.random.seed(seed)
     print(f"Random seed set to {seed} (python random, numpy; scikit-learn estimators "
@@ -38,6 +39,7 @@ def set_seeds(seed: int) -> None:
 
 
 def main(argv=None) -> int:
+    """Parse command-line options and run the full analysis pipeline."""
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--permutations", type=int, default=config.N_PERMUTATIONS,
