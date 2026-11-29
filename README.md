@@ -279,6 +279,8 @@ python run_all.py --skip-permutation    # skip the permutation test entirely
 python run_all.py --seed 123            # use a non-default random seed (default 20260809)
 ```
 
+Run `python run_all.py --help` to list every option.
+
 The canonical workbook is
 [`data/raw/behavioral_pte_source.xlsx`](data/raw/behavioral_pte_source.xlsx). Its checksum, schema,
 and row counts are recorded in [`data/manifest.json`](data/manifest.json).
