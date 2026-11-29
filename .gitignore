@@ -24,3 +24,7 @@ Thumbs.db
 .mypy_cache/
 coverage.xml
 .env
+.env.*
+*.log
+*.swp
+desktop.ini
