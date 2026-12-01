@@ -1,3 +1,6 @@
+<!-- umbrella-banner -->
+<p align="center"><img src=".github/banner.png" alt="Habituation After Injury: predict track" width="100%"></p>
+
 # Acute Visual-Habituation Kinetics as a Candidate Predictor of Later Seizure-Like Activity
 
 **A longitudinal larval-zebrafish study combining pressure-wave injury, 60-fps infrared video
